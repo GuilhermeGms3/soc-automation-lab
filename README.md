@@ -32,6 +32,8 @@ python scripts/alert_forwarder.py --input samples/alerts.json --dry-run
 - `wazuh/decoders/local_decoder.xml`: custom decoder examples.
 - `scripts/alert_forwarder.py`: sends alerts to webhook/Slack.
 - `docs/playbook.md`: incident response flow.
+- `kibana/soc-dashboard-base.ndjson`: baseline Kibana dashboard export.
+- `docs/kibana-import.md`: dashboard import walkthrough.
 
 ## Roadmap
 
