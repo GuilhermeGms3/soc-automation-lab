@@ -1,0 +1,5 @@
+<decoder name="custom-suspicious-command">
+  <prematch>suspicious_cmd:</prematch>
+  <regex offset="after_prematch">user=(\S+) src=(\S+) cmd=(.+)</regex>
+  <order>user,srcip,command</order>
+</decoder>

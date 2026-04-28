@@ -1,0 +1,15 @@
+[
+  {
+    "rule": {
+      "id": "100201",
+      "level": 12,
+      "description": "Brute force pattern confirmed"
+    },
+    "agent": {
+      "name": "web-server-01"
+    },
+    "data": {
+      "srcip": "185.22.10.7"
+    }
+  }
+]

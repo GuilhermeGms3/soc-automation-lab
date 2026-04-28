@@ -1,0 +1,26 @@
+<group name="local,syslog,authentication_failures">
+  <rule id="100200" level="10">
+    <if_group>authentication_failed</if_group>
+    <description>Possible brute force authentication attempt detected</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+  </rule>
+
+  <rule id="100201" level="12" frequency="8" timeframe="120">
+    <if_matched_sid>100200</if_matched_sid>
+    <same_srcip />
+    <description>Brute force pattern confirmed from same source IP</description>
+    <mitre>
+      <id>T1110.001</id>
+    </mitre>
+  </rule>
+
+  <rule id="100202" level="9">
+    <field name="data.command">(nc|ncat|netcat|powershell -enc)</field>
+    <description>Potential suspicious command execution detected</description>
+    <mitre>
+      <id>T1059</id>
+    </mitre>
+  </rule>
+</group>
